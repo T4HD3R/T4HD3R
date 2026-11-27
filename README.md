@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Jassar Ayiken (@T4HD3R)" src="./assets/header-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-light.svg" />
+  <img alt="Jassar Ayiken (@T4HD3R)" src="./assets/card-light.svg" width="100%" />
 </picture>
 
 <br />
