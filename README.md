@@ -6,12 +6,6 @@
 
 <br />
 
-I care as much about how a button feels and how components align as how the backend scales and deploys.
-
-I build and ship software from the first line of code to production, keeping a daily pulse on UI/UX craft, clean architecture, and what's next in AI.
-
-<br />
-
 <a href="https://x.com/aspj6771">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/x-pill-dark.svg" />
