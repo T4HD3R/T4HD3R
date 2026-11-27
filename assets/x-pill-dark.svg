@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="32" viewBox="0 0 118 32" role="img" aria-label="X (@aspj6771)">
+  <rect x="0.5" y="0.5" width="117" height="31" rx="15.5" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+  <!-- X mark (12x12 optically centered at y=16) -->
+  <g transform="translate(14, 10) scale(0.5)">
+    <path fill="#F5F5F7" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+  </g>
+  <text x="34" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#E5E5EA" letter-spacing="-0.1">
+    @aspj6771
+  </text>
+</svg>

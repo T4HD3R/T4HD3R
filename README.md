@@ -12,16 +12,10 @@ I build and ship software from the first line of code to production, keeping a d
 
 <br />
 
-### What I focus on
-
-**UI / UX Craft** — Optical alignment, spacing rhythm, and micro-interactions that hold up under close inspection.
-
-**Code to Production** — Clean full-stack engineering paired with DevOps ownership—designing, building, and deploying the whole loop.
-
-**AI** — Tracking new models, tools, and workflows every day, and putting the good ones straight to work.
-
-<br />
-
----
-
-<sub><a href="https://x.com/aspj6771">X (@aspj6771)</a></sub>
+<a href="https://x.com/aspj6771">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/x-pill-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/x-pill-light.svg" />
+    <img alt="X (@aspj6771)" src="./assets/x-pill-light.svg" height="32" />
+  </picture>
+</a>
